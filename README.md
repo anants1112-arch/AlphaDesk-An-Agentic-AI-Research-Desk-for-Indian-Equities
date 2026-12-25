@@ -47,3 +47,14 @@ Attention, multi-head attention, positional encoding, the encoder and decoder bl
   - GFG RAG: https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/
     - (For revising the theoretical concepts after learning the complete theory.)
   - Official LangChain Documentation: https://docs.langchain.com/oss/python/langchain/messages
+
+## Week 3
+
+### LangGraph
+
+- *CampusX Video Series*
+  - https://www.youtube.com/playlist?list=PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL
+    - (You don't need to go through everything for the time being. After going through the uploaded notebook and slides, if any concept is not clear, you can refer to the relevant video.)
+- *Alternative Resources:*
+  - GFG LangGraph: https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/
+  - Official Documentation: https://www.langchain.com/langgraph
